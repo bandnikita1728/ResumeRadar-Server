@@ -10,6 +10,20 @@ const STOP_WORDS = new Set([
   "very", "just", "about", "above", "after", "as", "before", "between",
   "during", "including", "into", "through", "throughout", "up", "upon",
   "while", "also", "how", "what", "when", "where", "who", "which", "why",
+  // Job description generic words
+  "role", "join", "team", "company", "location", "duration", "stipend",
+  "month", "months", "looking", "passionate", "assist", "based", "per",
+  "new", "get", "use", "make", "work", "working", "job", "position",
+  "candidate", "applicant", "apply", "please", "must", "ability",
+  "strong", "good", "great", "excellent", "etc", "well", "like",
+  "help", "using", "within", "across", "related", "following", "least",
+  "including", "plus", "bonus", "offer", "perks", "responsibilities",
+  "requirements", "preferred", "nice", "equivalent", "years", "year",
+  "intern", "internship", "full", "time", "part", "hybrid", "remote",
+  "office", "000", "labs", "lab", "designing", "implementing", "conduct",
+  "latest", "papers", "large", "reviews", "training", "datasets",
+  "cutting", "edge", "letter", "recommendation", "placement", "offer",
+  "mention", "techminds", "bangalore", "india"
 ]);
 
 const extractKeywords = (text, limit = 40) => {

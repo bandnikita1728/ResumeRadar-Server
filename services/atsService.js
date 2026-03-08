@@ -41,7 +41,7 @@ Respond ONLY with valid JSON, no markdown, no explanation:
 
     return {
       matchedSkills: parsed.matchedSkills || [],
-      missingSkills: [...(parsed.missingSkills || []), ...(parsed.jdSkillsNotInResume || [])],
+      missingSkills: [...new Set([...(parsed.missingSkills || []), ...(parsed.jdSkillsNotInResume || [])])],
     };
   } catch (err) {
     console.error("AI skill matching failed, falling back:", err.message);
